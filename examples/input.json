@@ -1,0 +1,8 @@
+{
+  "output": "{\"answer\":\"hello\",\"count\":2,\"ok\":true}",
+  "schema": {
+    "answer": "string",
+    "count": "integer",
+    "ok": "boolean"
+  }
+}
